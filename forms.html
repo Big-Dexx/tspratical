@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMS PRACTICE</title>
+</head>
+<body>
+   <h1>DESTINY FORM</h1>
+    <form action="/submit" method="post"></form>
+
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required placeholder="destiny">
+    <br>
+<p></p>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required placeholder="destiny@example.com">
+    <br>
+    <p></p>
+    <label for="phone">Phone:</label>
+    <input type="tel" id="phone" name="phone" placeholder="00000000"  maxlength="11"  required pattern="[0-9]{11}" title="Please enter a 11-digit phone number">
+    <br>
+    <p></p>
+    <label for="DOB">Date of Birth:</label>
+    <input type="date" id="DOB" name="DOB">
+    
+    </p>
+     <label for="gender">Gender:</label>
+    <select id="gender" name="gender">
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+        <option value="other">Other</option>
+    </select>
+    <br>
+    <p> 
+    <label for="class">Class:</label>
+    <select id="class" name="class">
+        <option value="Level 1">Web Design</option>
+        <option value="Level 2">UI/UX</option>
+        <option value="Level 3">Cyber Security</option>
+        <option value="Level 4">Cloud Deveops</option>
+    </select>
+    <br>
+<p>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required minlength="8" title="Password must be at least 8 characters long with uppercase, Lowercase, number and special character" placeholder="*********">    
+    <br>
+    </p>
+    <label for="comment">comment:</label>
+    <textarea id="comment" name="comment" placeholder="LEAVE A MESSAGE FOR US" maxlength="500" required></textarea>
+<p> </p>
+    <input type="checkbox" id="terms" name="terms" required>
+    <label for="terms">I agree to the terms and conditions</label>
+
+    <p></p>
+    <button type="submit">Register</button>
+
+    <button type="reset">Reset</button>
+</body>
+</html>
