@@ -1,0 +1,279 @@
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: dark;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  background: #0b1020;
+  color: #f4f6ff;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at top left, #243267 0, transparent 42%),
+    radial-gradient(ellipse at bottom right, #183a42 0, transparent 38%),
+    #0b1020;
+}
+
+button, select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: .45;
+}
+
+.container {
+  width: min(900px, 92%);
+  margin: 0 auto;
+  padding: 42px 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 34px;
+}
+
+.logo {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #8b7cff, #4edac0);
+  font-size: 28px;
+}
+
+h1, h2, h3, p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 5px;
+  font-size: clamp(27px, 5vw, 38px);
+  letter-spacing: -1.5px;
+}
+
+h1 span {
+  color: #8b7cff;
+}
+
+.header p, .muted {
+  color: #9da7c4;
+  line-height: 1.6;
+}
+
+.header p {
+  margin-bottom: 0;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  padding: 6px;
+  margin-bottom: 18px;
+  border: 1px solid #28304b;
+  border-radius: 15px;
+  background: #11182a;
+}
+
+.tab {
+  flex: 1;
+  padding: 13px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: #aeb7d1;
+}
+
+.tab.active {
+  color: white;
+  background: #30395e;
+}
+
+.panel {
+  padding: clamp(20px, 5vw, 36px);
+  border: 1px solid #29324d;
+  border-radius: 22px;
+  background: rgba(17, 24, 42, .93);
+  box-shadow: 0 20px 70px #0002;
+}
+
+.panel h2 {
+  margin-bottom: 8px;
+  font-size: 24px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.mic-area {
+  display: grid;
+  justify-items: center;
+  gap: 15px;
+  padding: 32px 0 20px;
+}
+
+.mic-button {
+  width: 94px;
+  height: 94px;
+  border: 0;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #8879ff, #5b55db);
+  box-shadow: 0 0 0 12px #8879ff18;
+  font-size: 36px;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.mic-button:hover {
+  transform: scale(1.04);
+}
+
+.mic-button.recording {
+  background: #e44f70;
+  box-shadow: 0 0 0 12px #e44f701f;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  50% { box-shadow: 0 0 0 20px #e44f700c; }
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0;
+}
+
+.button {
+  padding: 12px 18px;
+  border: 1px solid #394361;
+  border-radius: 11px;
+  color: white;
+  background: #222c47;
+}
+
+.button:hover:not(:disabled) {
+  filter: brightness(1.15);
+}
+
+.button.primary {
+  width: 100%;
+  margin-top: 16px;
+  border: 0;
+  background: linear-gradient(100deg, #7c6df0, #4f8eea);
+  font-weight: 700;
+}
+
+.button.secondary {
+  background: #202941;
+}
+
+.transcript {
+  min-height: 145px;
+  padding: 20px;
+  border: 1px solid #2b3551;
+  border-radius: 14px;
+  background: #0c1222;
+  color: #e2e8ff;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.field-label {
+  display: block;
+  margin: 24px 0 8px;
+  font-weight: 600;
+}
+
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #394361;
+  border-radius: 10px;
+  color: white;
+  background: #171f35;
+}
+
+.dropzone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+  padding: 32px 16px;
+  border: 2px dashed #47527a;
+  border-radius: 16px;
+  text-align: center;
+  cursor: pointer;
+  background: #151d32;
+}
+
+.dropzone.dragover {
+  border-color: #8b7cff;
+  background: #252649;
+}
+
+.dropzone input {
+  display: none;
+}
+
+.upload-icon {
+  color: #9d91ff;
+  font-size: 34px;
+}
+
+.file-name {
+  color: #d5d9f1;
+  overflow-wrap: anywhere;
+}
+
+.error {
+  color: #ff8098;
+  white-space: pre-wrap;
+}
+
+footer {
+  padding: 24px 0 0;
+  color: #7783a4;
+  text-align: center;
+  font-size: 13px;
+}
+
+@media (max-width: 540px) {
+  .container {
+    padding: 24px 0;
+  }
+
+  .header {
+    align-items: flex-start;
+  }
+
+  .logo {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+  }
+
+  .tabs {
+    flex-direction: column;
+  }
+
+  .panel {
+    border-radius: 17px;
+  }
+}

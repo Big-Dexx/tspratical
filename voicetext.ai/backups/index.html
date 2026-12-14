@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VoiceText AI</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="logo">🎙️</div>
+      <div>
+        <h1>VoiceText <span>AI</span></h1>
+        <p>Turn your voice into text, effortlessly.</p>
+      </div>
+    </header>
+
+    <nav class="tabs">
+      <button class="tab active" data-tab="live">Live transcription</button>
+      <button class="tab" data-tab="upload">Audio upload</button>
+    </nav>
+
+    <section id="live" class="panel">
+      <h2>Speak and see your words</h2>
+      <p class="muted">Allow microphone access, then start speaking.</p>
+      <div class="mic-area">
+        <button id="startBtn" class="mic-button" aria-label="Start recording">🎙️</button>
+        <p id="liveStatus">Ready when you are</p>
+      </div>
+      <div class="actions">
+        <button id="stopBtn" class="button secondary" disabled>Stop</button>
+        <button id="clearLiveBtn" class="button secondary">Clear text</button>
+      </div>
+      <div  id="liveTranscript" class="transcript" aria-live="polite">Your live transcript will appear here…</div>
+<p class="muted"><span id="wordCount">0</span> words</p>
+<div class="actions">
+  <button id="copyLiveBtn" class="button secondary">Copy transcript</button>
+  <button id="downloadLiveBtn" class="button secondary">Download .txt</button>
+</div>
+
+    </section>
+
+    <section id="upload" class="panel hidden">
+      <h2>Transcribe an audio file</h2>
+      <p class="muted">Upload a recording and let the AI turn it into text.</p>
+
+      <label class="field-label" for="language">Audio language</label>
+      <select id="language">
+        <option value="auto">Detect automatically</option>
+        <option value="en">English</option>
+        <option value="yo">Yoruba</option>
+        <option value="ig">Igbo</option>
+        <option value="ha">Hausa</option>
+        <option value="fr">French</option>
+        <option value="es">Spanish</option>
+        <option value="pt">Portuguese</option>
+        <option value="ar">Arabic</option>
+        <option value="hi">Hindi</option>
+        <option value="zh">Chinese</option>
+        <option value="ja">Japanese</option>
+      </select>
+
+      <label id="dropzone" class="dropzone">
+        <input id="audioFile" type="file"
+          accept=".wav,.mp3,.m4a,.mp4,.mpeg,.mpga,.webm,.ogg,.oga,.flac,.aac,.wma,audio/*">
+        <span class="upload-icon">⬆</span>
+        <strong>Choose an audio file</strong>
+        <span class="muted">or drop your file here · Max 100 MB</span>
+        <span id="fileName" class="file-name">No file selected</span>
+      </label>
+
+      <button id="transcribeBtn" class="button primary" disabled>Transcribe audio</button>
+      <p id="uploadStatus" class="muted" aria-live="polite"></p>
+      <p id="uploadError" class="error" role="alert"></p>
+
+      <div id="resultArea" class="hidden">
+        <h3>Transcript</h3>
+        <p id="resultInfo" class="muted"></p>
+        <div id="uploadTranscript" class="transcript"></div>
+        <div class="actions">
+          <button id="copyBtn" class="button secondary">Copy transcript</button>
+          <button id="downloadBtn" class="button secondary">Download .txt</button>
+        </div>
+      </div>
+    </section>
+
+    <footer>VoiceText AI · Your voice, in words.</footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
