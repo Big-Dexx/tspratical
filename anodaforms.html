@@ -7,9 +7,7 @@
 </head>
 <body>
     <h1>Sign In</h1>
-    <p>
-     <form action="/submit" method="post"></form>
-
+    <form action="/submit" method="post">
 
 <b>Portal Account</b>
 <br>Your use of this portal means that you accept
@@ -18,47 +16,49 @@
 <br>if you already have a Portal Account.
 <p>
  <b>Sign up or Log in with Social Media </b>
-<p>
+</p>
 <b>Log In with Email</b>
 <br> Log in here if you already have a Portal Account.
 
 <p> 
- <label for="Email">Email:</label>
-     <input type="email" id="Email" name="email" required> 
-     
-     <P>
-      <label for="Password">Password:</label>
-      <input type="password" id="Password" required>
-     
-      <p>
-        <button> <label for="submit" width="40">Log In</label></button>
-
-    <p><b> New Portal Users</b>
-       <br> Create a Portal Account to Continue.
-      </p>
-        <label for="name">Name:</label>
-        <input type="text" id="name" name="name" required> 
-        <p> 
-
-         <label for="Last name/Surname">Last name/Surname:</label>
-         <input type="text" id="Last name/Surname" name="Last name/Surname" required>
-
-            <p> 
-         <label for="Mobile Number">Mobile Number</label>
-         <input type="tel" id="Mobile number" name="Mobile Number" required maxlength="11" >
-         
-         <p>
-        <label for="Email">Email:</label>
-        <input type="email" id=""Email name="email" required> 
-         </p>
-           <label for="Password">Password:</label>
-           <input type="password" id="password" name="password" maxlength="16" required>
-        </p>
-       <input type="checkbox">
-       <label for="I'm not a robot">I'm not a robot</label>
-    </p>
-     <button><b>  <label for="Sign Up">Sign Up</label></b> </button>
-    <br>
-    </p>
+ <label for="email">Email:</label>
+     <input type="email" id="email" name="email" required> 
+</p>
+<p>
+  <label for="loginPassword">Password:</label>
+  <input type="password" id="loginPassword" name="loginPassword" required>
+</p>
+<p>
+  <button type="submit">Log In</button>
+</p>
+<p><b> New Portal Users</b>
+   <br> Create a Portal Account to Continue.
+</p>
+<label for="name">Name:</label>
+<input type="text" id="name" name="name" required> 
+<p> 
+ <label for="lastname">Last name/Surname:</label>
+ <input type="text" id="lastname" name="lastname" required>
+ <input type="text" id="lastnameSurname" name="lastnameSurname" required>
+<p> 
+ <label for="MobileNumber">Mobile Number</label>
+ <input type="tel" id="MobileNumber" name="MobileNumber" required maxlength="11" >
+</p>
+<p>
+  <label for="signupEmail">Email:</label>
+  <input type="email" id="signupEmail" name="signupEmail" required> 
+</p>
+<p>
+   <label for="password">Password:</label>
+   <input type="password" id="password" name="password" maxlength="16" required>
+</p>
+<p>
+   <input type="checkbox" id="notRobot" name="notRobot" required>
+   <label for="notRobot">I'm not a robot</label>
+</p>
+<p>
+ <button type="submit" name="signup">Sign Up</button>
+</p>
+</form>
 </body>
 </html>
